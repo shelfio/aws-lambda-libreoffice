@@ -11,7 +11,6 @@ export default [
       'renovate.json',
       'tsconfig.json',
       '.pnpm-store/',
-      '.serverless/',
     ],
   },
 ];
