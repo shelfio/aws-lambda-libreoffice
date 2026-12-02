@@ -15,4 +15,6 @@ allowBuilds:
   unrs-resolver: false
 pmOnFail: ignore
 minimumReleaseAgeExclude:
+  # Approved exception (2026-12-02): cross-spawn 7.1.2 fixes CVE-2026-137199 (OPS-7465); remove after 2026-12-13.
+  - 'cross-spawn@7.1.2'
   - '@shelf/*'
